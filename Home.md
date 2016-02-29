@@ -1,4 +1,4 @@
-# UI Frameworks in ASP-MVC. 
+# UI Frameworks en ASP-MVC. 
 
 Este proyecto tiene como finalidad estudiar los diferentes frameworks de presentacion y aplicarlos a un proyecto ASP.NET MVC, la finalidad es conocer como se referencian y se llaman los componentes necesarios para integrar los frameworks de presentacion con un proyecto ASP.Net MVC. 
 
