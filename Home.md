@@ -2,17 +2,17 @@
 
 Este proyecto tiene como finalidad estudiar los diferentes frameworks de presentacion y aplicarlos a un proyecto ASP.NET MVC, la finalidad es conocer como se referencian y se llaman los componentes necesarios para integrar los frameworks de presentacion con un proyecto ASP.Net MVC. 
 
-A continuacion adjunto la arquitectura como esta organizado el proyecto
-![Arquitectura del proyecto](http://imgur.com/CzBZMMr)
+### A continuacion adjunto la arquitectura como esta organizado el proyecto
+![Arquitectura del proyecto](https://mariobot.files.wordpress.com/2016/02/projectuiframeworks.png)
 
-Ejemplo del proyecto de Home
-![Proyecto de HOME](http://imgur.com/zecAqSo)
+### Ejemplo del proyecto de Home
+![Proyecto de HOME](https://mariobot.files.wordpress.com/2016/02/home.png)
 
-Ejemplo proyecto Materialized
-![Materialized](http://imgur.com/h623SEN)
+### Ejemplo proyecto Materialized
+![Materialized](https://mariobot.files.wordpress.com/2016/02/materialized.png)
 
-Ejemplo Skeleton
-![Skeleton](http://imgur.com/soidpso)
+### Ejemplo Skeleton
+![Skeleton](https://mariobot.files.wordpress.com/2016/02/skeleton.png)
 
-Ejemplo HTML5
-![HTML5](http://imgur.com/e7SPa7o)
+### Ejemplo HTML5
+![HTML5](https://mariobot.files.wordpress.com/2016/02/html5.png)
